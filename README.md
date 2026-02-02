@@ -1,2 +1,8 @@
-# w2026_devops_class
+# w2026\_devops\_class
+
 Sample repo to learn Git commands
+
+
+
+Mubashsir Ul Muiz Akib
+
